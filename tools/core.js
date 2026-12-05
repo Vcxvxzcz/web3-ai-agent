@@ -28,3 +28,5 @@ function summarize(records){
   if(!Number.isFinite(cost)||!Number.isFinite(received))throw Error("Totals exceed numeric precision.");
   return {count:records.length,cost,received,net:received-cost};
 }
+
+if (typeof module !== 'undefined' && module.exports) module.exports = {unlock, allowanceData, decodeAllowance, summarize};
